@@ -1,0 +1,133 @@
+:root{
+    --accent:#38bdf8;
+    --muted: #050102;
+}
+
+
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+font-family:'Courier New', Courier, monospace;
+    margin: 0;
+    background: linear-gradient(180deg,rgb(34, 61, 61) 0%,rgb(196, 42, 42) 80%);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 28px;
+
+}
+
+.warp{
+    width: min(1100px,96%);
+   display: grid; 
+      grid-template-columns:1fr 360px ;
+gap: 20px;
+}
+.card{
+  background: linear-gradient(110deg,rgb(245, 115, 115),rgba(0,0,0,0.02)); 
+  padding:18px ; 
+  border-radius: 12px;
+  box-shadow: 0 6px 24px black;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+h1{
+    font-size: 20px;
+    margin: 0;
+}
+
+.input{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 12px;
+
+}
+.search{
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 10px;
+}
+input,select,textarea,button{
+    font: inherit;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid black;
+    background:transparent ;
+    color: inherit;
+
+    
+}
+input::placeholder{
+    color: var(--muted);
+}
+
+.btn{
+background: var(--accent);
+border: none;
+color:white;
+padding: 8px 12px;
+cursor: pointer;
+}
+
+
+
+
+
+.btn-secondary{background:transparent;border:2px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+
+#taskList{
+  list-style: none;  
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+   max-height: 40vh;
+   overflow: auto;
+}
+
+.task{
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    padding: 10px;
+    border-radius: 10px;
+    border:1px solid rgba(255,255,255,0.03);
+    background:linear-gradient(180deg, rgba(88, 81, 81, 0.01), rgba(29, 21, 21, 0.03));
+    cursor:grab;
+}
+.active{
+background-color: red;
+}
+.task.dragging{opacity:0.6}
+.task .title{flex:1}
+.task.done .title{text-decoration:line-through;opacity:0.65}
+
+.right-col{display:flex;flex-direction:column;gap:12px}
+
+textarea{min-height:120px;resize:vertical}
+.small{font-size:13px;color:var(--muted)}
+footer{display:flex;gap:8px;justify-content:space-between;align-items:center;margin-top:10px}
+
+#overlay{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+height: 100%;
+background-color:rgba(255,255,255,0.3);
+display: none;
+z-index: 999;}
+

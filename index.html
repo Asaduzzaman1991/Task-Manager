@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>User Profile Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+
+
+
+<div class="warp">
+
+  <div class="card">
+          <header >
+              <h1> Advanced To-Do &  Notes </h1>
+              <div class="small"> Persistent Searchable Sortable drag & drop</div>
+          </header>
+            <div class="inputs">
+                  <input id="taskInput" type="text" placeholder="Add a new task" >
+                  <input id="dateInput" type="date">
+                  <input id="categoryInput" type="text" placeholder="Category">
+              <button id="addBtn" class="btn">Add</button>
+
+
+<div id="overlay"></div>
+              
+              <div  style="display:flex;gap:8px; align-items:center;margin-bottom:10px;">
+                    <input id ="searchinput" placeholder="search Task">
+                  <select id="filterCategory" >
+                      <option value=""> all category</option>
+                  </select>
+
+                  <select id="sortselect">
+                      <option value=" dateasc">Date ↑</option>
+                      <option value="datedesc">Date ↓</option>
+                  </select>
+                  <button id="clearAll" class="btn-secondary"> clear All</button>
+              </div>
+
+                <ul  id="taskList"> </ul>
+
+
+
+
+
+
+              <footer>
+                  <div class="small">Task<span id="count"></span></div>
+                  <div class="small"> Tip: drag tasks to reorder</div>
+        
+             </footer>
+
+            </div>
+  </div>
+
+
+
+  <div class="right-col">
+
+        <div class="card">
+              <h1> Notes</h1>
+              <textarea id="notesArea" placeholder="Personal notes saved automatically..."> </textarea>
+              <div>
+                    <div class="small">Autosaved to localStorage </div>
+                    <button id="exportBtn">Export JSON</button>
+              </div>
+        </div>
+
+  </div>
+
+    <div class="card">
+          <h3>Selected Task Preview</h3>
+          <div id="preview" class="small"></div>
+    </div>
+ 
+
+</div>
+
+
+
+
+  <script type="module" src="mainjs.js?v=1"></script>
+
+</body>
+</html>
